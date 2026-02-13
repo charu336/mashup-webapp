@@ -135,5 +135,5 @@ Conclusion
 This project successfully demonstrates the implementation of a Mashup Application using Python, fulfilling both command-line and web-based requirements. The solution adheres to the assignment constraints and provides a scalable and modular approach to mashup development.
 
 
-Charu
+Charu|
 102303113
